@@ -16,12 +16,11 @@ Metamask : connects your browser to the ethereum node
 Ganache : connects to metamask to add test ether to your account 
 run on any testnet using remix ide . Works fine.
 
-However for front end dev , used truffle framework , set up TestRPC and run unbox truffle webpack command. Then under the contracts add the solidity code . now in the migrations folder the deploycontracts.js create a variable for solidity code . call it through deploy . 
+However for front end dev , used truffle framework , set up TestRPC and run unbox truffle webpack command. Then under the contracts add the solidity code . now in the migrations folder inside deploycontracts.js  file create a variable for notary.sol  . call it through deploy . 
 
 
 
 Question 
 1. How to pass parameters t hash and fee through truffle ?
-
 
 
